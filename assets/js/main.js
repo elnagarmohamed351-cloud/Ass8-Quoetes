@@ -18,30 +18,14 @@ var QuoteList = [
     comment: "You miss 100% of the shots you don't take.",
   },
 ];
-localStorage.setItem("users", JSON.stringify(QuoteList));
-
-function changeQuote() {
-  var user = {
-    comment: "",
-    name: "",
-  };
-  QuoteList.push(user);
-
-  QuoteList = JSON.parse(localStorage.getItem("users"));
-
-  displayQuote();
-
-}
 
 function displayQuote(){
+var randomIndex = Math.floor(Math.random() * QuoteList.length);
+var quote = QuoteList[randomIndex];
 
-    var cartona = "";
-    for(var i = 0; i < QuoteList.length; i++){
-        cartona = `
-            <p>"${QuoteList[i].comment}"</p>
-            <p>${QuoteList[i].name}</p>
-        `;
-    }
-    myquotes.innerHTML = cartona;
-    // console.log(cartona);
+myquotes.innerHTML = `
+    <p>"${quote.comment}"</p>
+    <p>${quote.name}</p>
+`;
+
 }
