@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Gideon+Roman&family=League+Gothic&display=swap');
+
+
+:root{
+    --hedd-font: "League Gothic", sans-serif;
+    --main-font: Georgia, 'Times New Roman', Times, serif;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--main-font);
+    color: black;
+}
+
+.hedding h1{
+    font-family: var(--hedd-font);
+    font-size: 7rem;
+    font-weight: bold;
+    
+}
+
+.body h5{
+    font-size: 30px;
+}
+
+.body button{
+    background-color: blue;
+    color: white;
+    padding: 25px 80px;
+    margin-block: 35px;
+}
+
+.body button:hover{
+    background-color: rgb(2, 155, 2);
+}
+
+.body .quotes p{
+    font-size: 30px;
+}
